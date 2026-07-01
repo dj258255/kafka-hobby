@@ -1,0 +1,19 @@
+# Java build
+*.class
+target/
+build/
+out/
+.gradle/
+*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+
+# local broker data (segments, indexes)
+/data/
+/logs/
